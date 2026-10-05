@@ -1,102 +1,93 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Práctica Maquetado Web</title>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/icon?family=Material+Symbols+Outlined" rel="stylesheet">
+
+    <title>The Weeknd</title>
+
     <link rel="stylesheet" href="estilos.css">
 </head>
-<body>  
 
-    <header>
-        <span>página-web</span>
-    </header>
+<body>
 
-    <main>
-        <aside>
-            <h2>Menú</h2>
-            <nav>
-                <ul>
-                    <li><a href="#">1. Opción 1</a></li>
-                    <li><a href="#">2. Opción 2</a></li>
-                    <li><a href="#">3. Opción 3</a></li>
-                    <li><a href="#">4. Opción 4</a></li>
-                    <li><a href="#">5. Opción 5</a></li>
-                </ul>
-            </nav>
-        </aside>
+    <div class="pagina">
 
-        <section>
-            <article>
-                <img src="img/tonistark.jpg" alt="tonistark"> 
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
-            </article>
-            <article>
-                <img src="img/niño.jpg" alt="Imagen 2">
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
-            </article>
-            <article>
-                <img src="img/enamoraos.jpg" alt="Imagen 3">
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
-            </article>
-            <article>
-                <img src="img/chango.jpg" alt="Imagen 4">
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
-            </article>
-            <article>
-                <img src="img/ai.jpg" alt="Imagen 5">
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
-            </article>
-            <article>
-                <img src="img/6.jpg" alt="Imagen 6">
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
-            </article>
-            <article>
-                <img src="img/7.jpg" alt="Imagen 7">
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
-            </article>
-            <article>
-                <img src="img/8.jpg" alt="Imagen 8">
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
-            </article>
-            <article>
-                <img src="img/9.jpg" alt="Imagen 9">
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
-            </article>
-            <article>
-                <img src="img/10.jpg" alt="Imagen 10">
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
-            </article>
-            <article>
-                <img src="img/11.jpg" alt="Imagen 11">
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
-            </article>
-            <article>
-                <img src="img/12.jpg" alt="Imagen 12">
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
-            </article>
-        </section>
-    </main>
+        <!-- MENU -->
+        <div class="menu">
 
-    <footer>
-        <section class="footer-icons">
-            <span class="material-symbols-outlined">menu</span>
-            <span class="material-symbols-outlined">grid_view</span>
-            <span class="material-symbols-outlined">play_arrow</span>
-        </section>
-        <nav>
+            <h3>MENÚ</h3>
+
             <ul>
-                <li><a href="#">Google</a></li>
-                <li><a href="#">Opci5</a></li>
-                <li><a href="#">Opci4</a></li>
-                <li><a href="#">Opci3</a></li>
-                <li><a href="#">Opci2</a></li>
-                <li><a href="#">Opci1</a></li>
+                <li onclick="mostrarInicio()">Inicio</li>
+                <li onclick="mostrarDisco()">Disco</li>
+                <li onclick="mostrarCantante()">Cantante</li>
+                <li onclick="mostrarCancion()">Canción</li>
+                <li onclick="mostrarPlaylist()">Playlist</li>
             </ul>
-        </nav>
-    </footer>
+
+        </div>
+
+
+        <!-- CONTENIDO -->
+        <div class="contenido">
+
+            <h1 id="titulo">Cantante</h1>
+
+            <div class="formulario">
+
+                <label>Nombre:</label>
+                <input type="text">
+
+                <label>Edad:</label>
+                <input type="text">
+
+                <label>Género:</label>
+                <input type="text">
+
+                <label>Descripción:</label>
+                <input type="text">
+
+                <button onclick="guardar()">Guardar</button>
+
+            </div>
+
+
+            <!-- IMAGEN PRINCIPAL -->
+            <div class="imagen-principal">
+
+                <img src="https://www.republicrecords.com/cdn/shop/files/TheWeeknd-Edit.jpg?v=1746649811&width=2752"
+                    alt="The Weeknd">
+
+            </div>
+
+
+            <!-- IMAGEN DECORATIVA -->
+            <div class="imagen-pequena">
+
+                <img src="https://media.pitchfork.com/photos/679ccd3d67c4f0396ca86e94/2%3A3/w_4587%2Ch_6880%2Cc_limit/The-Weeknd.jpg"
+                    alt="The Weeknd">
+
+            </div>
+
+        </div>
+
+
+        <!-- PIE -->
+        <div class="pie">
+
+            <span>LDSM401</span>
+
+            <span>Alejandro Saul</span>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
 
 </body>
+
 </html>
